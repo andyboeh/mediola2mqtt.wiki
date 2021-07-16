@@ -23,6 +23,6 @@ The v6 only reports limited status changed via UPD on port 1901, so polling is p
 | Retrieve all device states | `XC_FNC=GetStates` |
 | Read configuration | `XC_FNC=GetStates&config=1` |
 | Refresh device states (via RF) | `XC_FNC=refreshSC&adr=01&type=ER` |
-| Get Elero ID | ? |
+| Get Elero ID | `XC_FNC=GetSI` look for EID |
 | Set Elero ID | ? |
 | Move Elero blind | `XC_FNC=SendSC&type=ER&data=01xx` where xx: 01 = Up, 02 = Stop, 00 = Down |
