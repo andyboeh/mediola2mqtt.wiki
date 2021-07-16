@@ -15,7 +15,7 @@ The v4 reports status changes via UDP on port 1902, so no polling is needed.
 
 # Relevant commands Gateway v6
 
-The v6 only reports limited status changed via UPD on port 1901, so polling is preferred.
+The v6 only reports limited status changes via UDP on port 1901, so polling is preferred.
 
 
 | Functionality | Command |
