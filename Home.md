@@ -11,7 +11,7 @@ The v4 reports status changes via UDP on port 1902, so no polling is needed.
 | Refresh device states (via RF) | `XC_FNC=refreshER&adr=01` |
 | Get Elero ID | `XC_FNC=GetSI` look for EID |
 | Set Elero ID | `XC_FNC=rfchipcmd&type=setERAdr&adr=123456` |
-| Move Elero blind | `XC_FNC=SendSC&type=ER&data=01xx` where xx: 01 = Up, 02 = Stop, 00 = Down, 0A = Air position, 0B = Shadow position (0A and 0B cannot be implemented due to limitations of the MQTT Cover integration of Homeassistant) |
+| Move Elero blind | `XC_FNC=SendSC&type=ER&data=01xx` where xx: 01 = Up, 02 = Stop, 00 = Down |
 
 # Relevant commands Gateway v6
 
@@ -25,4 +25,4 @@ The v6 only reports limited status changed via UPD on port 1901, so polling is p
 | Refresh device states (via RF) | `XC_FNC=refreshSC&adr=01&type=ER` |
 | Get Elero ID | `XC_FNC=GetSI` look for EID |
 | Set Elero ID | ? |
-| Move Elero blind | `XC_FNC=SendSC&type=ER&data=01xx` where xx: 01 = Up, 02 = Stop, 00 = Down |
+| Move Elero blind | `XC_FNC=SendSC&type=ER&data=01xx` where xx: 01 = Up, 02 = Stop, 00 = Down, 0A = Air position, 0B = Shadow position (0A and 0B cannot be implemented due to limitations of the MQTT Cover integration of Homeassistant) |
